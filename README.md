@@ -28,7 +28,7 @@ Ingeniero industrial con formación en análisis de datos para la toma de decisi
 
 | Proyecto | Descripción |
 |---|---|
-| [proceso-maestro](https://github.com/sebas-eng-co/proceso-maestro) | Juego por equipos para aprender SIPOC (Proveedores, Entradas, Proceso, Salidas, Clientes) y Matriz de riesgo. PWA (Aplicación Web Progresiva) instalable en Android. |
+| [proceso-maestro](https://github.com/sebas-eng-co/proceso-maestro) | Juego por equipos para aprender SIPOC (Proveedores, Entradas, Proceso, Salidas, Clientes) y Matriz de riesgo. PWA (Aplicación Web Progresiva) instalable en Android. [Jugar en línea](https://sebas-eng-co.github.io/proceso-maestro/) |
 
 ---
 
