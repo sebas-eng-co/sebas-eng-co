@@ -52,8 +52,8 @@ Ingeniero industrial con formación en análisis de datos para la toma de decisi
 
 <div align="center">
 
-![Estadísticas](https://github-readme-stats.vercel.app/api?username=sebas-eng-co&show_icons=true&theme=github_dark&hide_border=true&count_private=true)
-![Lenguajes](https://github-readme-stats.vercel.app/api/top-langs/?username=sebas-eng-co&layout=compact&theme=github_dark&hide_border=true)
+![Estadísticas](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sebas-eng-co&theme=github_dark)
+![Lenguajes](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sebas-eng-co&theme=github_dark)
 
 ![Racha](https://streak-stats.demolab.com?user=sebas-eng-co&theme=github-dark-blue&hide_border=true)
 
